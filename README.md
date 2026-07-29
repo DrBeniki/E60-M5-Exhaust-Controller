@@ -1,0 +1,1 @@
+Code for an Arduino based exhaust valve controller that uses the CANBUS to control the opening and closing of an aftermarket exhaust valve in an E60 M5. Exhaust valve behaviour is determined by multiple dimensions for an OEM style implementation.  
